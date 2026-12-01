@@ -1,110 +1,131 @@
 {
   "schema": 1,
-  "version": "v4.1.6-alpha.16.g1e4eca1d",
-  "published_at": "2026-11-30T03:23:24Z",
-  "source_release": "https://github.com/ArkMowers/MowerRelease/releases/tag/v4.1.6-alpha.16.g1e4eca1d",
-  "notes": "Windows x64 和 Android ARM64 Nightly，来自 [Mower alpha 提交](https://github.com/ArkMowers/arknights-mower/commit/1e4eca1d09e1f1deb8adecad120599f6b6ebbc82)。完整包和 OTA 均在此发布。",
+  "version": "v4.1.6-alpha.16.g1bfadf60",
+  "published_at": "2026-12-01T10:36:28Z",
+  "source_release": "https://github.com/ArkMowers/MowerRelease/releases/tag/v4.1.6-alpha.16.g1bfadf60",
+  "notes": "Windows x64 和 Android ARM64 Nightly，来自 [Mower alpha 提交](https://github.com/ArkMowers/arknights-mower/commit/1bfadf608deef46da5341d9650e64987518c435b)。完整包和 OTA 均在此发布。",
   "full_assets": [
     {
-      "name": "arknights-mower_4.1.6-alpha.16.g1e4eca1d_android_arm64.zip",
-      "size": 188380309,
-      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1e4eca1d/arknights-mower_4.1.6-alpha.16.g1e4eca1d_android_arm64.zip",
-      "digest": "sha256:507d0a8c6a71dd7c1660cd641394cb45f5b06c409f44eef53f66bd612d2779e5"
+      "name": "arknights-mower_4.1.6-alpha.16.g1bfadf60_android_arm64.zip",
+      "size": 188378684,
+      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1bfadf60/arknights-mower_4.1.6-alpha.16.g1bfadf60_android_arm64.zip",
+      "digest": "sha256:72c27f50b2a1f3f8d5359d67245d84429c0788b61a7d43ee59ac1dec543c4143"
     },
     {
-      "name": "arknights-mower_4.1.6-alpha.16.g1e4eca1d_windows_x64.zip",
-      "size": 143083814,
-      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1e4eca1d/arknights-mower_4.1.6-alpha.16.g1e4eca1d_windows_x64.zip",
-      "digest": "sha256:b6076f05c4bfa4be0910dc4f570c80d1c4ce7775a7f915bb4305400adb1b25e6"
+      "name": "arknights-mower_4.1.6-alpha.16.g1bfadf60_windows_x64.zip",
+      "size": 143085840,
+      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1bfadf60/arknights-mower_4.1.6-alpha.16.g1bfadf60_windows_x64.zip",
+      "digest": "sha256:b4907876505d5703ec4d0542b9d044c59ee5f7afd8d29c6316fbfea1089f05f1"
     }
   ],
   "ota_assets": [
     {
-      "name": "arknights-mower-ota_4.1.6-alpha.15.g019f845c_to_4.1.6-alpha.16.g1e4eca1d_android_arm64.zip",
-      "size": 6084461,
-      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1e4eca1d/arknights-mower-ota_4.1.6-alpha.15.g019f845c_to_4.1.6-alpha.16.g1e4eca1d_android_arm64.zip",
-      "digest": "sha256:e5f72f6d415032b3c79e7ba8c9d0e524c50dcd2d7937e4f1f96b5169b071e17c"
+      "name": "arknights-mower-ota_4.1.6-alpha.15.g019f845c_to_4.1.6-alpha.16.g1bfadf60_android_arm64.zip",
+      "size": 6285767,
+      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1bfadf60/arknights-mower-ota_4.1.6-alpha.15.g019f845c_to_4.1.6-alpha.16.g1bfadf60_android_arm64.zip",
+      "digest": "sha256:9d89b769289d0eb18c560b59d52a4242456bb8bae5c56c84b63cc0d7470f7cf6"
     },
     {
-      "name": "arknights-mower-ota_4.1.6-alpha.15.g019f845c_to_4.1.6-alpha.16.g1e4eca1d_windows_x64_v2.zip",
-      "size": 8159422,
-      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1e4eca1d/arknights-mower-ota_4.1.6-alpha.15.g019f845c_to_4.1.6-alpha.16.g1e4eca1d_windows_x64_v2.zip",
-      "digest": "sha256:d4386ec75349c7ab0cf0b0f68c6efc2a6cca1cc50120e6ad988e4a0a2dc2eeec"
+      "name": "arknights-mower-ota_4.1.6-alpha.15.g019f845c_to_4.1.6-alpha.16.g1bfadf60_windows_x64_v2.zip",
+      "size": 8201048,
+      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1bfadf60/arknights-mower-ota_4.1.6-alpha.15.g019f845c_to_4.1.6-alpha.16.g1bfadf60_windows_x64_v2.zip",
+      "digest": "sha256:c6b1e82980190fa154b436dfdd6f2bf435c1081aeaad8541f647f951166acb49"
     },
     {
-      "name": "arknights-mower-ota_4.1.6-alpha.15.g53ccc7e1_to_4.1.6-alpha.16.g1e4eca1d_android_arm64.zip",
-      "size": 7685108,
-      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1e4eca1d/arknights-mower-ota_4.1.6-alpha.15.g53ccc7e1_to_4.1.6-alpha.16.g1e4eca1d_android_arm64.zip",
-      "digest": "sha256:c4261fac6e318d24f92cbce3418a321529c1d3dc6e18a15a9049f68347fa512e"
+      "name": "arknights-mower-ota_4.1.6-alpha.15.gf745cea3_to_4.1.6-alpha.16.g1bfadf60_android_arm64.zip",
+      "size": 6482996,
+      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1bfadf60/arknights-mower-ota_4.1.6-alpha.15.gf745cea3_to_4.1.6-alpha.16.g1bfadf60_android_arm64.zip",
+      "digest": "sha256:6e61873b23439ef32d21af97e1c777b76fda50676ff7f81365fe5b54c31096ee"
     },
     {
-      "name": "arknights-mower-ota_4.1.6-alpha.15.g53ccc7e1_to_4.1.6-alpha.16.g1e4eca1d_windows_x64_v2.zip",
-      "size": 9232092,
-      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1e4eca1d/arknights-mower-ota_4.1.6-alpha.15.g53ccc7e1_to_4.1.6-alpha.16.g1e4eca1d_windows_x64_v2.zip",
-      "digest": "sha256:0605c4f95a8c6d38079c8be200c0eb00ecdf9234975afe85581f401b72746e27"
+      "name": "arknights-mower-ota_4.1.6-alpha.15.gf745cea3_to_4.1.6-alpha.16.g1bfadf60_windows_x64_v2.zip",
+      "size": 8548965,
+      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1bfadf60/arknights-mower-ota_4.1.6-alpha.15.gf745cea3_to_4.1.6-alpha.16.g1bfadf60_windows_x64_v2.zip",
+      "digest": "sha256:238c1c9086b65469edcfe9c80e5619fce6fa781c61ef03c04e2bb20da6feb4b6"
     },
     {
-      "name": "arknights-mower-ota_4.1.6-alpha.15.gf745cea3_to_4.1.6-alpha.16.g1e4eca1d_android_arm64.zip",
-      "size": 6295567,
-      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1e4eca1d/arknights-mower-ota_4.1.6-alpha.15.gf745cea3_to_4.1.6-alpha.16.g1e4eca1d_android_arm64.zip",
-      "digest": "sha256:55b0b5b1aebae061c81b0cc5ef19c06344d808be95759635ff9f8b5e504d6403"
+      "name": "arknights-mower-ota_4.1.6-alpha.15_to_4.1.6-alpha.16.g1bfadf60_android_arm64.zip",
+      "size": 19260777,
+      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1bfadf60/arknights-mower-ota_4.1.6-alpha.15_to_4.1.6-alpha.16.g1bfadf60_android_arm64.zip",
+      "digest": "sha256:7bdb222419de09ffddf72a9b3470ec01083a7ffab0deaa29755ebc47e3cd9be4"
     },
     {
-      "name": "arknights-mower-ota_4.1.6-alpha.15.gf745cea3_to_4.1.6-alpha.16.g1e4eca1d_windows_x64_v2.zip",
-      "size": 8521390,
-      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1e4eca1d/arknights-mower-ota_4.1.6-alpha.15.gf745cea3_to_4.1.6-alpha.16.g1e4eca1d_windows_x64_v2.zip",
-      "digest": "sha256:1b07b9d0e243657a2bcfaa9f0f382b21d1d6445111b802f13e8fcd3d7d964133"
+      "name": "arknights-mower-ota_4.1.6-alpha.15_to_4.1.6-alpha.16.g1bfadf60_windows_x64_v2.zip",
+      "size": 35655172,
+      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1bfadf60/arknights-mower-ota_4.1.6-alpha.15_to_4.1.6-alpha.16.g1bfadf60_windows_x64_v2.zip",
+      "digest": "sha256:97391adba9b610c78745ab355f5f99fd19c62eedc2441a84b15dbfa60b5dd635"
     },
     {
-      "name": "arknights-mower-ota_4.1.6-alpha.15_to_4.1.6-alpha.16.g1e4eca1d_android_arm64.zip",
-      "size": 19248374,
-      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1e4eca1d/arknights-mower-ota_4.1.6-alpha.15_to_4.1.6-alpha.16.g1e4eca1d_android_arm64.zip",
-      "digest": "sha256:e0795207eccac9f05ad2185768e0cff7c5f99f4e9b9fb38686253040c3342da2"
+      "name": "arknights-mower-ota_4.1.6-alpha.16.g1e4eca1d_to_4.1.6-alpha.16.g1bfadf60_android_arm64.zip",
+      "size": 1202448,
+      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1bfadf60/arknights-mower-ota_4.1.6-alpha.16.g1e4eca1d_to_4.1.6-alpha.16.g1bfadf60_android_arm64.zip",
+      "digest": "sha256:f2c39b6e2e785a9d14e066725033cb8288124a7427eb22dfeb62a978e5573d9e"
     },
     {
-      "name": "arknights-mower-ota_4.1.6-alpha.15_to_4.1.6-alpha.16.g1e4eca1d_windows_x64_v2.zip",
-      "size": 35654482,
-      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1e4eca1d/arknights-mower-ota_4.1.6-alpha.15_to_4.1.6-alpha.16.g1e4eca1d_windows_x64_v2.zip",
-      "digest": "sha256:a96f42c24cec1959fbc405a5f7c5ce402dcbb8a0fceb7cf4454baabc57ec2eed"
+      "name": "arknights-mower-ota_4.1.6-alpha.16.g1e4eca1d_to_4.1.6-alpha.16.g1bfadf60_windows_x64_v2.zip",
+      "size": 349431,
+      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1bfadf60/arknights-mower-ota_4.1.6-alpha.16.g1e4eca1d_to_4.1.6-alpha.16.g1bfadf60_windows_x64_v2.zip",
+      "digest": "sha256:f3e633b82c03ae95a2d0b47d4ef18920d66f413eb54035d0dd3a2c02238582ef"
     },
     {
-      "name": "arknights-mower-ota_4.1.6-alpha.16.gbbb0be54_to_4.1.6-alpha.16.g1e4eca1d_android_arm64.zip",
-      "size": 1243855,
-      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1e4eca1d/arknights-mower-ota_4.1.6-alpha.16.gbbb0be54_to_4.1.6-alpha.16.g1e4eca1d_android_arm64.zip",
-      "digest": "sha256:8c1741e35cb6e8d5045a74de0a354553d76841b665f6e5999f6469cda649f0b0"
+      "name": "arknights-mower-ota_4.1.6-alpha.16.gbbb0be54_to_4.1.6-alpha.16.g1bfadf60_android_arm64.zip",
+      "size": 1445182,
+      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1bfadf60/arknights-mower-ota_4.1.6-alpha.16.gbbb0be54_to_4.1.6-alpha.16.g1bfadf60_android_arm64.zip",
+      "digest": "sha256:998a002b038e062768508428b9e8d5b8271f42fa4001f7252d227580d720c14d"
     },
     {
-      "name": "arknights-mower-ota_4.1.6-alpha.16.gbbb0be54_to_4.1.6-alpha.16.g1e4eca1d_windows_x64_v2.zip",
-      "size": 308128,
-      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1e4eca1d/arknights-mower-ota_4.1.6-alpha.16.gbbb0be54_to_4.1.6-alpha.16.g1e4eca1d_windows_x64_v2.zip",
-      "digest": "sha256:85bec198edc475b23aa32950e9b12136566b0808b0b08f6aff415da82c412154"
+      "name": "arknights-mower-ota_4.1.6-alpha.16.gbbb0be54_to_4.1.6-alpha.16.g1bfadf60_windows_x64_v2.zip",
+      "size": 349750,
+      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1bfadf60/arknights-mower-ota_4.1.6-alpha.16.gbbb0be54_to_4.1.6-alpha.16.g1bfadf60_windows_x64_v2.zip",
+      "digest": "sha256:231e9ed0826847aea496e4b09c4c55de896e679436ec373cd7b3e0920838e461"
     },
     {
-      "name": "arknights-mower-ota_4.1.6-alpha.16.geed8b8bd_to_4.1.6-alpha.16.g1e4eca1d_android_arm64.zip",
-      "size": 1376577,
-      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1e4eca1d/arknights-mower-ota_4.1.6-alpha.16.geed8b8bd_to_4.1.6-alpha.16.g1e4eca1d_android_arm64.zip",
-      "digest": "sha256:729b4e6965ac1d3842d1a28394c9ec4c829b7908d20194b89086ec4024972494"
+      "name": "arknights-mower-ota_4.1.6-alpha.16.geed8b8bd_to_4.1.6-alpha.16.g1bfadf60_android_arm64.zip",
+      "size": 1577897,
+      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1bfadf60/arknights-mower-ota_4.1.6-alpha.16.geed8b8bd_to_4.1.6-alpha.16.g1bfadf60_android_arm64.zip",
+      "digest": "sha256:f511528bf3fdbc5575fc4122342f755aca59aea778c476badcdca97b3df64899"
     },
     {
-      "name": "arknights-mower-ota_4.1.6-alpha.16.geed8b8bd_to_4.1.6-alpha.16.g1e4eca1d_windows_x64_v2.zip",
-      "size": 3878259,
-      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1e4eca1d/arknights-mower-ota_4.1.6-alpha.16.geed8b8bd_to_4.1.6-alpha.16.g1e4eca1d_windows_x64_v2.zip",
-      "digest": "sha256:5ef6beb321c4716cafb57a10c46066f7d1c1300dacd22dfa0c8b9279bc4edb6d"
+      "name": "arknights-mower-ota_4.1.6-alpha.16.geed8b8bd_to_4.1.6-alpha.16.g1bfadf60_windows_x64_v2.zip",
+      "size": 3919936,
+      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1bfadf60/arknights-mower-ota_4.1.6-alpha.16.geed8b8bd_to_4.1.6-alpha.16.g1bfadf60_windows_x64_v2.zip",
+      "digest": "sha256:afc6fe3a0c38810fcb7a4d845833b9afb4bbf6c0d5837b335e1b74a3f8b05f8b"
     },
     {
-      "name": "arknights-mower-ota_4.1.6-alpha.16_to_4.1.6-alpha.16.g1e4eca1d_android_arm64.zip",
-      "size": 3724422,
-      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1e4eca1d/arknights-mower-ota_4.1.6-alpha.16_to_4.1.6-alpha.16.g1e4eca1d_android_arm64.zip",
-      "digest": "sha256:adef18925de2767ddae5243186456aa60febc21d5b572a8d77fb43928de83ae7"
+      "name": "arknights-mower-ota_4.1.6-alpha.16_to_4.1.6-alpha.16.g1bfadf60_android_arm64.zip",
+      "size": 3925722,
+      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1bfadf60/arknights-mower-ota_4.1.6-alpha.16_to_4.1.6-alpha.16.g1bfadf60_android_arm64.zip",
+      "digest": "sha256:eb69bbe12de7700853ea72574558d3285c385adf140c8f9b011094e139ea0213"
     },
     {
-      "name": "arknights-mower-ota_4.1.6-alpha.16_to_4.1.6-alpha.16.g1e4eca1d_windows_x64_v2.zip",
-      "size": 6070196,
-      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1e4eca1d/arknights-mower-ota_4.1.6-alpha.16_to_4.1.6-alpha.16.g1e4eca1d_windows_x64_v2.zip",
-      "digest": "sha256:da99b5430ce42c3b754277b02c9ec4251a05b61d00b93075db6cbbc6848b16f3"
+      "name": "arknights-mower-ota_4.1.6-alpha.16_to_4.1.6-alpha.16.g1bfadf60_windows_x64_v2.zip",
+      "size": 6111818,
+      "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1bfadf60/arknights-mower-ota_4.1.6-alpha.16_to_4.1.6-alpha.16.g1bfadf60_windows_x64_v2.zip",
+      "digest": "sha256:6082c9d3eb556c0cee2dd64ae06b7bba3f0baa41346200e1f28699bbe949dc68"
     }
   ],
   "history": [
+    {
+      "schema": 1,
+      "version": "v4.1.6-alpha.16.g1e4eca1d",
+      "published_at": "2026-11-30T03:23:24Z",
+      "source_release": "https://github.com/ArkMowers/MowerRelease/releases/tag/v4.1.6-alpha.16.g1e4eca1d",
+      "notes": "Windows x64 和 Android ARM64 Nightly，来自 [Mower alpha 提交](https://github.com/ArkMowers/arknights-mower/commit/1e4eca1d09e1f1deb8adecad120599f6b6ebbc82)。完整包和 OTA 均在此发布。",
+      "full_assets": [
+        {
+          "name": "arknights-mower_4.1.6-alpha.16.g1e4eca1d_android_arm64.zip",
+          "size": 188380309,
+          "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1e4eca1d/arknights-mower_4.1.6-alpha.16.g1e4eca1d_android_arm64.zip",
+          "digest": "sha256:507d0a8c6a71dd7c1660cd641394cb45f5b06c409f44eef53f66bd612d2779e5"
+        },
+        {
+          "name": "arknights-mower_4.1.6-alpha.16.g1e4eca1d_windows_x64.zip",
+          "size": 143083814,
+          "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.16.g1e4eca1d/arknights-mower_4.1.6-alpha.16.g1e4eca1d_windows_x64.zip",
+          "digest": "sha256:b6076f05c4bfa4be0910dc4f570c80d1c4ce7775a7f915bb4305400adb1b25e6"
+        }
+      ]
+    },
     {
       "schema": 1,
       "version": "v4.1.6-alpha.16.gbbb0be54",
@@ -207,27 +228,6 @@
           "size": 142539644,
           "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.15.g53ccc7e1/arknights-mower_4.1.6-alpha.15.g53ccc7e1_windows_x64.zip",
           "digest": "sha256:0a166fc76639bec18001b254e1d1094b4b0b38bbd784fc88c4fd34be6d8a8d54"
-        }
-      ]
-    },
-    {
-      "schema": 1,
-      "version": "v4.1.6-alpha.15.gfb0391cd",
-      "published_at": "2026-11-24T05:56:19Z",
-      "source_release": "https://github.com/ArkMowers/MowerRelease/releases/tag/v4.1.6-alpha.15.gfb0391cd",
-      "notes": "Windows x64 和 Android ARM64 Nightly，来自 [Mower alpha 提交](https://github.com/ArkMowers/arknights-mower/commit/fb0391cd98716a04c020c673a52a331b39fab9ec)。完整包和 OTA 均在此发布。",
-      "full_assets": [
-        {
-          "name": "arknights-mower_4.1.6-alpha.15.gfb0391cd_android_arm64.zip",
-          "size": 188174940,
-          "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.15.gfb0391cd/arknights-mower_4.1.6-alpha.15.gfb0391cd_android_arm64.zip",
-          "digest": "sha256:74eb2e240636b14094c1589c943bfa17a270e3c1906bac32483fb7927aacf4cb"
-        },
-        {
-          "name": "arknights-mower_4.1.6-alpha.15.gfb0391cd_windows_x64.zip",
-          "size": 142434223,
-          "url": "https://github.com/ArkMowers/MowerRelease/releases/download/v4.1.6-alpha.15.gfb0391cd/arknights-mower_4.1.6-alpha.15.gfb0391cd_windows_x64.zip",
-          "digest": "sha256:17db7b6dd6482605dbeccd545bcb0df0d3c0dad4f5c178ee9fd29d53d2c9317f"
         }
       ]
     }
